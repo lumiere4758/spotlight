@@ -1,53 +1,241 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8">
+    <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Spotlight for famous movies">
     <title>Document</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <header>
-        <h1>S<span style="color: #ff0040">potlight</span></h1>
+    <header data-aos="fade-down" data-aos-duration="2000">
+        <h1><span style="color: #ff0040;">MD</span>VD</h1>
         <nav>
-            <a href="">Home</a>
-            <a href="">Movie</a>
-            <a href="">Anime</a>
-            <a href="">Series</a>
+          <a href="#">Home</a>
+          <a href="#">Movie</a>
+          <a href="#">Anime</a>
+          <a href="#">series</a>
         </nav>
+  
         <div class="search-box">
-            <img src="public/search.png" alt="search-icon">
-            <input type="text" placeholder="Search">
+          <img src="public/search.png" alt=search-icon">
+          <input type="text" name="Search" placeholder="search" >
         </div>
     </header>
 
     <!-- carousel -->
     <div class="carousel">
-        <!--LIST-->
+        <!-- list item -->
         <div class="list">
             <div class="item">
-                <img src="public/1.png" alt="squid game">
+                <img src="public/1.png" alt="Squid Game">
                 <div class="content">
                     <h1>Squid Game</h1>
                     <div class="details">
                         <p>2021</p>
-                        <p>2 season</p>
+                        <p>16+</p>
+                        <p>2 Seasons</p>
                         <p>Drama</p>
                     </div>
-                    <h4>Amazing series</h4>
-
+                    <h4>A south korean series</h4>
+                    
                     <div class="buttons">
                         <button class="download-btn">Download</button>
                         <button class="trailer-btn">Trailer</button>
                     </div>
+                    <div class="vid-box">
+                        <video src="public/squid game.mp4" type="video/mp4" controls class="vid-trailer"  ></video>
+                    </div>
+                </div>
+            </div>
+            <div class="item">
+                <img src="public/2.png" alt="One Piece">
+                <div class="content">
+                    <h1>One Piece</h1>
+                    <div class="details">
+                        <p>1999</p>
+                        <p>13+</p>
+                        <p>1000+ EP</p>
+                        <p>Action</p>
+                    </div>
+                    <h4>Japanese Manga Anime Series</h4>
+        
+                    <div class="buttons">
+                        <button class="download-btn">Download</button>
+                        <button class="trailer-btn">Trailer</button>
+                    </div>
+                    <div class="vid-box">
+                        <video controls id="vid" class="vid-trailer"  src="public/squid game.mp4" type="video/mp4"></video>
+                    </div>
+                </div>
+            </div>
+            <div class="item">
+                <img src="public/3.png" alt="Shogun">
+                <div class="content">
+                    <h1>Shogun</h1>
+                    <div class="details">
+                        <p>2021</p>
+                        <p>16+</p>
+                        <p>1 Season</p>
+                        <p>Drama</p>
+                    </div>
+                    <h4>A historical drama series</h4>
+        
+                    <div class="buttons">
+                        <button class="download-btn">Download</button>
+                        <button class="trailer-btn">Trailer</button>
+                    </div>
+                    <div class="vid-box">
+                        <video controls id="vid" class="vid-trailer"  src="public/squid game.mp4" type="video/mp4"></video>
+                    </div>
+                </div>
+            </div>
+            <div class="item">
+                <img src="public/4.png" alt="Demon Slayer">
+                <div class="content">
+                    <h1>Demon Slayer</h1>
+                    <div class="details">
+                        <p>2019</p>
+                        <p>17+</p>
+                        <p>4 Seasons</p>
+                        <p>Action</p>
+                    </div>
+                    <h4>Cool Animations, whatever you say!</h4>
+        
+                    <div class="buttons">
+                        <button class="download-btn">Download</button>
+                        <button class="trailer-btn">Trailer</button>
+                    </div>
+                    <div class="vid-box">
+                        <video controls id="vid" class="vid-trailer"  src="public/squid game.mp4" type="video/mp4"></video>
+                    </div>
+                </div>
+            </div>
 
+            <div class="item">
+                <img src="public/5.png" alt="Game of Thrones">
+                <div class="content">
+                    <h1>Game of Thrones</h1>
+                    <div class="details">
+                        <p>2011</p>
+                        <p>17+</p>
+                        <p>6 Seasons</p>
+                        <p>Drama</p>
+                    </div>
+                    <h4>A fantasy drama series</h4>
+        
+                    <div class="buttons">
+                        <button class="download-btn">Download</button>
+                        <button class="trailer-btn">Trailer</button>
+                    </div>
+                    <div class="vid-box">
+                        <video controls id="vid" class="vid-trailer"  src="public/squid game.mp4" type="video/mp4"></video>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item">
+                <img src="public/6.png" alt="Jujutsu Kaisen">
+                <div class="content">
+                    <h1>Jujutsu Kaisen (TV)</h1>
+                    <div class="details">
+                        <p>2020</p>
+                        <p>17+</p>
+                        <p>2 Seasons</p>
+                        <p>Action</p>
+                    </div>
+                    <h4>Toji is the real</h4>
+        
+                    <div class="buttons">
+                        <button class="download-btn">Download</button>
+                        <button class="trailer-btn">Trailer</button>
+                    </div>
+                    <div class="vid-box">
+                        <video controls id="vid" class="vid-trailer"  src="public/squid game.mp4" type="video/mp4"></video>
+                    </div>
                 </div>
             </div>
         </div>
-    </div>
-</body>
+        <!-- list thumnail -->
+        <div class="thumbnail">
+            <div class="item">
+                <img src="public/1.png" alt="Squid Game">
+                <div class="thum-content">
+                    <div class="title">
+                        Name Slider
+                    </div>
+                    <div class="description">
+                        Description
+                    </div>
+                </div>
+            </div>
+            <div class="item">
+                <img src="public/2.png" alt="One Piece">
+                <div class="thum-content">
+                    <div class="title">
+                        Name Slider
+                    </div>
+                    <div class="description">
+                        Description
+                    </div>
+                </div>
+            </div>
+            <div class="item">
+                <img src="public/3.png" alt="Shogun">
+                <div class="thum-content">
+                    <div class="title">
+                        Name Slider
+                    </div>
+                    <div class="description">
+                        Description
+                    </div>
+                </div>
+            </div>
+            <div class="item">
+                <img src="public/4.png" alt="Demon Slayer">
+                <div class="thum-content">
+                    <div class="title">
+                        Name Slider
+                    </div>
+                    <div class="description">
+                        Description
+                    </div>
+                </div>
+            </div>
 
+            <div class="item">
+                <img src="public/5.png" alt="Game of Thrones">
+                <div class="thum-content">
+                    <div class="title">
+                        Name Slider
+                    </div>
+                    <div class="description">
+                        Description
+                    </div>
+                </div>
+            </div>
+
+            <div class="item">
+                <img src="public/6.png" alt="Jujutsu Kaisen">
+                <div class="thum-content">
+                    <div class="title">
+                        Name Slider
+                    </div>
+                    <div class="description">
+                        Description
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- next prev -->
+        <div class="arrows">
+            <button id="prev"><</button>
+            <button id="next">></button>
+        </div>
+
+        <!-- time running -->
+        <div class="time"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
 </html>
