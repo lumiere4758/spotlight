@@ -12,6 +12,8 @@ header {
     padding: 0 50px;
     justify-content: space-between;
     align-items: center;
+    position: relative;
+    z-index: 100;
 }
 header h1 {
     font-size: 24px;
@@ -57,4 +59,79 @@ nav a{
 
 nav a:hover{
     color: #ff0040;
+}
+
+
+/* Carousel */
+.carousel{
+    height: 100vh;
+    width: 100vw;
+    overflow: hidden;
+    position: relative;
+    margin-top: -70px;
+}
+
+.carousel .list .item{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+.carousel .list .item img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.carousel .list .item .content{
+    position: absolute;
+    top: 10%;
+    width: 1140px;
+    max-width: 80%;
+    left: 50%;
+    transform: translateX(-50%);
+    padding-right: 30%;
+    box-sizing: border-box;
+    text-shadow: 0 0 15px black;  
+}
+
+.content h1{
+    font-size: 65px;
+    font-weight: bold;
+    text-wrap: nowrap;
+}
+.details{
+    display:flex;
+    text-wrap: nowrap;
+    margin-bottom: -20px;
+}
+
+.details p{
+    border-right: 2px solid white;
+    font-size: 25px;
+    font-weight: bold;
+    color: #ffcc00;
+    padding: 0 10px;
+}
+
+.details p:last-child{
+    border-right: none;
+}
+
+.content h4{
+    max-width: 400px;
+    font-size: 20px;
+    line-height: 25px;
+    margin: 40px 0;
+}
+.carousel .buttons{
+    display: flex;
+}
+
+.download-btn{
+    
 }
